@@ -1,0 +1,42 @@
+/* Custom CSS */
+body {
+    font-family: 'Amazon Ember', Arial, sans-serif;
+    background-color: #F3F3F1;
+}
+
+#header {
+    padding: 8px 0;
+}
+
+.carousel-inner img {
+    border-radius: 8px;
+}
+
+.btn-warning {
+    background-color: #FFA41C;
+    border-color: #FFA41C;
+}
+
+.btn-warning:hover {
+    background-color: #e59517;
+    border-color: #e59517;
+}
+
+.btn-danger {
+    background-color: #F73859;
+    border-color: #F73859;
+}
+
+.btn-danger:hover {
+    background-color: #e0334f;
+    border-color: #e0334f;
+}
+
+#backToTopBtn {
+    border-radius: 50%;
+    padding: 10px;
+}
+
+footer {
+    margin-top: 2rem;
+}
